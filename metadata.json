@@ -1,0 +1,5 @@
+{
+  "name": "ISOBAR Prediction Market",
+  "description": "A high-fidelity weather prediction market interface combining physics-based voting visualization with glassmorphism UI.",
+  "requestFramePermissions": []
+}
